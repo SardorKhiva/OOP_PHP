@@ -7,9 +7,14 @@
 // require_once ('../app/Odam.php');  // bu composersiz ishlaydi
 require_once ('../vendor/autoload.php'); // bu composer bilan ishlaydi
 
-$Sardor1 = new \App\Odam();
-$Sardor2 = new App\Worker();
+// constructor orqali obyekt yaratish va qiymatlar berish
+$Sardor1 = new \App\Odam(["Sardor", "Uzb"], ["Toshkent", "Chilonzor"], 1999, 25); 
+$Sardor2 = new App\Worker();  // constructor bo'lmasa ham obyekt olish mumkin
 
 $Sardor1->ism();
 $Sardor2->work();
+
+var_dump($Sardor1);
+var_dump($Sardor2);
+
 
